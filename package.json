@@ -118,7 +118,7 @@
 		"node-poppler": "^11.0.0",
 		"node-unrtf": "^8.1.0",
 		"pino": "^10.4.0",
-		"redoc": "^2.5.4",
+		"redoc": "^3.0.1",
 		"secure-json-parse": "^4.1.0",
 		"tesseract.js": "^7.0.0",
 		"word-extractor": "^1.0.4"
