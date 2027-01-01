@@ -114,7 +114,7 @@
 		"is-html": "^2.0.0",
 		"jsdom": "^27.0.0",
 		"language-tags": "^1.0.9",
-		"mammoth": "^1.13.0",
+		"mammoth": "^1.13.1",
 		"node-poppler": "^11.0.0",
 		"node-unrtf": "^8.1.0",
 		"pino": "^10.4.0",
